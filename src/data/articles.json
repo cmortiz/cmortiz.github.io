@@ -1,5 +1,18 @@
 [
   {
+    "title": "The Resource Cost of Qubit-to-Oscillator State Transfer in Hybrid Quantum Processors",
+    "authors": "with Jim Furches",
+    "venue": "Submitted",
+    "image": "/img/qubit-oscillator-transfer.png",
+    "category": "Quantum Computation and Quantum Information",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2612.37973"
+      }
+    ]
+  },
+  {
     "title": "Encoded Quantum Signal Processing for Heisenberg-Limited Metrology",
     "authors": "with Rui Jie Tang and Nathan Wiebe",
     "venue": "Submitted",
